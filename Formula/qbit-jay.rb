@@ -5,21 +5,21 @@
 class QbitJay < Formula
   desc "Persistent memory for AI coding agents. Agent-agnostic, single binary, zero dependencies."
   homepage "https://github.com/qbitdevz/qbit-jay"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/qbitdevz/qbit-jay/releases/download/v0.1.0/qbit-jay_0.1.0_darwin_amd64.tar.gz"
-      sha256 "c817235f9a2ff2d17dcc7f9a044a39bcea725ed38a1898bb4cc6d0d3012e90f9"
+      url "https://github.com/qbitdevz/qbit-jay/releases/download/v0.2.0/qbit-jay_0.2.0_darwin_amd64.tar.gz"
+      sha256 "5d148975daa874b79e25c51d1c3e5c43bbb154de632d286a7b5c54545c3b066c"
 
       define_method(:install) do
         bin.install "qbit-jay"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/qbitdevz/qbit-jay/releases/download/v0.1.0/qbit-jay_0.1.0_darwin_arm64.tar.gz"
-      sha256 "894495aa9a355116d7f7da2c0e64d2cde7a5238d9630d6d57ead1c2b5ec75591"
+      url "https://github.com/qbitdevz/qbit-jay/releases/download/v0.2.0/qbit-jay_0.2.0_darwin_arm64.tar.gz"
+      sha256 "c8f1733265982c6c301abe2fff75fc82f0e440e67e915fe21c3765822758fc1f"
 
       define_method(:install) do
         bin.install "qbit-jay"
@@ -29,15 +29,15 @@ class QbitJay < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/qbitdevz/qbit-jay/releases/download/v0.1.0/qbit-jay_0.1.0_linux_amd64.tar.gz"
-      sha256 "c3ae1a70c17aa2cd4c37d499d6be0c68362d7331a457976c37aac91956e96261"
+      url "https://github.com/qbitdevz/qbit-jay/releases/download/v0.2.0/qbit-jay_0.2.0_linux_amd64.tar.gz"
+      sha256 "60061242a1f58563a734dfe25599d0654918ef0c802db50250b8ce6ff33cf48e"
       define_method(:install) do
         bin.install "qbit-jay"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/qbitdevz/qbit-jay/releases/download/v0.1.0/qbit-jay_0.1.0_linux_arm64.tar.gz"
-      sha256 "0fd88564bf8b4d8a2744ff36c3e3e32695092fa76a2da9069905fdbaf93d7c87"
+      url "https://github.com/qbitdevz/qbit-jay/releases/download/v0.2.0/qbit-jay_0.2.0_linux_arm64.tar.gz"
+      sha256 "1de05ac5476a50a2a24ee2d44bde4b828e113c1c68dcfbf65526282c04068cf2"
       define_method(:install) do
         bin.install "qbit-jay"
       end
